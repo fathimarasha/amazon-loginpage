@@ -1,0 +1,46 @@
+.main{
+ display: flex;
+    align-items: center;
+    height: 65vh;
+   flex-direction: column; 
+}
+
+#img{
+    height: 45px;
+    width: auto;
+}
+
+section{
+   width: 320px;
+   padding: 25px;
+   border: 2px solid #bebbb7;
+   border-radius: 15px; 
+   
+}
+#name{
+    width: 96%;
+    height: 25px;
+    border-color: grey;
+}
+
+
+#button{
+    width: 98%;
+    height: 30px;
+    border-color: transparent;
+    border-radius: 11px;
+    background: rgb(235, 191, 47);
+    color : black
+ 
+}
+footer{
+text-align: center;
+
+
+}
+.footer1{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+}
